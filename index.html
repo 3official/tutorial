@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natale in due · I due pinguini innamorati</title>
+<meta name="description" content="Tutorial passo passo per modellare in due una coppia di pinguini in pasta polimerica.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f4c4a">
+<meta property="og:title" content="Natale in due">
+<meta property="og:description" content="Il tutorial passo passo dei due pinguini innamorati">
+<meta property="og:image" content="https://3official.github.io/tutorial/img/anteprima.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐧</text></svg>">
+<style>
+:root{color-scheme:light;--petrolio:#0f4c4a;--rosso:#b3302a;--crema:#fff8ec;--bordo:#eedfc4;--menta:#e8f1ed;--testo:#2c2f2e;--serif:"Noto Serif",Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--testo);font:17px/1.6 "Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header.testa,footer{max-width:820px;margin:auto;padding:0 16px}
+img{display:block;width:100%;height:auto}
+h1,h2,h3{font-family:var(--serif);color:var(--petrolio);line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2.6rem,12vw,4.2rem);margin:0}
+h2{font-size:clamp(1.6rem,6.5vw,2.2rem);margin:0 0 18px}
+h3{font-size:1.25rem;margin:0 0 8px}
+p{margin:0 0 12px}
+a{color:var(--rosso);text-underline-offset:3px}
+section{padding-top:52px}
+.testa{padding-top:28px}
+.sotto{font:1.3rem/1.35 var(--serif);color:var(--rosso);margin:6px 0 18px}
+.copertina{border-radius:18px}
+.occhiello{color:var(--rosso);font-weight:700;font-size:.85rem;margin-bottom:6px}
+.fatti{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 22px;padding:0;list-style:none}
+.fatti li{background:var(--petrolio);color:#fff;border-radius:12px;padding:12px;text-align:center;font-size:.88rem;line-height:1.35}
+.fatti b{display:block;font-size:1.08rem}
+.bottone{display:block;text-align:center;background:var(--rosso);color:#fff;font-weight:700;text-decoration:none;border-radius:14px;padding:15px 20px;margin:20px 0}
+.barra{position:sticky;top:0;z-index:5;background:var(--petrolio);color:#fff}
+.barra div{max-width:820px;margin:auto;padding:8px 16px;display:flex;align-items:center;gap:12px;min-height:52px}
+.barra progress{flex:1;min-width:40px;height:8px;appearance:none;border:0;border-radius:9px;overflow:hidden;background:#ffffff40}
+.barra progress::-webkit-progress-bar{background:#ffffff40}
+.barra progress::-webkit-progress-value{background:#ffc861}
+.barra progress::-moz-progress-bar{background:#ffc861}
+.barra span{font-size:.9rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.barra a{color:#fff;font-weight:700;font-size:.9rem;white-space:nowrap;padding:8px 0}
+.indice{list-style:none;padding:0;margin:0;background:#fff;border:1px solid var(--bordo);border-radius:16px;overflow:hidden}
+.indice li+li{border-top:1px solid var(--bordo)}
+.indice a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;color:var(--petrolio);font-weight:600;text-decoration:none}
+.indice small{color:#66615a;font-weight:400;white-space:nowrap}
+.passo,.cosa,.ricetta li,.forno{background:#fff;border:1px solid var(--bordo);border-radius:16px}
+.passo{padding:12px;margin-bottom:16px}
+.passo img,.cosa img{border-radius:12px;background:#eef5f1}
+.passo>div{padding:14px 6px 4px}
+.num{display:inline-grid;place-items:center;min-width:36px;height:36px;border-radius:50%;background:var(--rosso);color:#fff;font-weight:700;margin-bottom:8px}
+.tag{display:inline-block;background:var(--menta);color:var(--petrolio);font-weight:700;font-size:.88rem;border-radius:16px;padding:5px 13px}
+.tag a{color:inherit}
+.fatto{display:flex;align-items:center;gap:12px;min-height:48px;border-top:1px solid var(--bordo);padding-top:8px;font-weight:600;cursor:pointer}
+.fatto input{width:26px;height:26px;margin:0;accent-color:var(--petrolio)}
+.passo:has(input:checked){background:#f5faf7;border-color:#a9cbbd}
+.nota{background:var(--menta);border-left:5px solid var(--petrolio);border-radius:8px;padding:14px 16px;margin:16px 0 0}
+.nota.attenti{background:#fdeceb;border-color:var(--rosso)}
+.griglia{display:grid;gap:14px}
+.cosa{padding:12px 12px 6px}.cosa h3{margin-top:12px}
+.ricetta{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px}
+.ricetta li{padding:12px 16px}
+.ricetta h3{display:flex;align-items:center;gap:10px;font-size:1.1rem}
+.ricetta i{width:18px;height:18px;border-radius:50%;border:1px solid #0003;flex:none}
+dl{margin:0;font-size:.95rem}dl div{display:grid;grid-template-columns:6.4em 1fr;gap:8px;padding:3px 0}
+dt{color:#66615a}dd{margin:0}
+.forni{display:grid;gap:12px}
+.forno{padding:18px;text-align:center}.forno p{margin:0}
+.gradi{font:700 2.1rem/1.3 var(--serif);color:var(--rosso)}.gradi.b{color:#0d7780}
+.misure{padding-left:20px}
+footer{padding:44px 16px 48px;text-align:center;color:#66615a;font-size:.92rem}
+.fine{font:1.5rem/1.3 var(--serif);color:var(--rosso)}
+:focus-visible{outline:3px solid #e09a1a;outline-offset:3px}
+@media(min-width:640px){
+.fatti{grid-template-columns:repeat(4,1fr)}.griglia,.forni,.ricetta{grid-template-columns:1fr 1fr}
+.passo{display:grid;grid-template-columns:46% 1fr;gap:14px;align-items:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="testa">
+<p class="occhiello">Kit regalo di Natale · Pasta polimerica</p>
+<h1>Natale in due</h1>
+<p class="sotto">Il tutorial passo passo dei due pinguini innamorati</p>
+<img class="copertina" src="img/copertina.webp" width="1400" height="1050" alt="Due pinguini in pasta polimerica abbracciati sulla neve, con cappellini, sciarpe e un cuore rosso">
+<ul class="fatti"><li><b>27 passaggi</b>ognuno illustrato</li><li><b>90-120 minuti</b>di modellazione in due</li><li><b>2 cotture</b>separate, una per marca</li><li><b>14 × 9 cm circa</b>la scenetta finita</li></ul>
+<p>Questo non è un regalo da scartare e mettere via: è una serata da fare insieme. Ognuno modella il pinguino che rappresenta l’altra persona, a metà lavoro ve li scambiate, e alla fine firmate la scena con un cuoricino che porta le vostre iniziali.</p>
+<p>Seguite i pannelli uno alla volta: ogni illustrazione mostra com’erano i pinguini <b>dopo</b> quel passaggio. Spuntate «Fatto» e il telefono si ricorda dove siete arrivati. Se un pinguino viene un po’ storto, è solo più vostro.</p>
+<a class="bottone" href="#pacchetto">Iniziamo</a>
+</header>
+<nav class="barra" aria-label="Avanzamento"><div><span id="conto">0 di 27</span><progress id="avanti" max="27" value="0" aria-label="Passaggi completati"></progress><a id="riprendi" href="#passo-1">Vai al passo 1</a><a href="#indice">Indice</a></div></nav>
+<main>
+<section id="indice"><h2>Indice</h2><ol class="indice">
+<li><a href="#pacchetto"><span>Cosa c’è nel pacchetto</span></a></li><li><a href="#ricetta"><span>Quantità e cotture</span></a></li>
+<li><a href="#parte-1"><span>Preparazione</span><small>Passaggi 1-3</small></a></li><li><a href="#parte-2"><span>I corpi</span><small>Passaggi 4-6</small></a></li><li><a href="#parte-3"><span>Pance e visi</span><small>Passaggi 7-9</small></a></li><li><a href="#parte-4"><span>Dettagli del viso</span><small>Passaggi 10-12</small></a></li><li><a href="#parte-5"><span>Alette e scambio</span><small>Passaggi 13-15</small></a></li><li><a href="#parte-6"><span>Cappellini e sciarpe</span><small>Passaggi 16-18</small></a></li><li><a href="#parte-7"><span>Cuore e supporti</span><small>Passaggi 19-21</small></a></li><li><a href="#parte-8"><span>Base e prima cottura</span><small>Passaggi 22-24</small></a></li><li><a href="#parte-9"><span>Seconda cottura e montaggio</span><small>Passaggi 25-27</small></a></li>
+<li><a href="#cuoricini"><span>Extra: due cuoricini</span></a></li><li><a href="#sagome"><span>Misure e sagome</span></a></li></ol></section>
+<section id="pacchetto"><p class="occhiello">Gli ingredienti</p><h2>Nel pacchetto trovate tutto questo</h2><div class="griglia"><article class="cosa"><img src="img/i1.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Set pasta polimerica 36 colori"><h3>Set pasta polimerica 36 colori</h3><p>36 blocchi da 20 g ciascuno, circa 720 g in tutto; ogni blocco circa 6,2 × 3,4 × 0,8 cm. Neri e grigi, marroni e beige, bianchi, rossi e rosa, arancioni e gialli, verdi, blu e azzurri, viola.</p></article><article class="cosa"><img src="img/i2.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Utensili per scultura"><h3>Utensili per scultura</h3><p>Inclusi nel set: punta con anello, spatola piatta, lama a foglia, punta angolata ed estremità biforcuta. Bastano per tutti i passaggi.</p></article><article class="cosa"><img src="img/i3.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Confezione accessori"><h3>Confezione accessori</h3><p>1 anello portachiavi con catenella, 4 laccetti neri con moschettone, gancetti per orecchini, perni a occhiello metallici, 5 perline gialle, 1 mollettina nera, 1 base rotonda tipo spilla, 1 base anello.</p></article><article class="cosa"><img src="img/i4.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Fimo Soft bianco, 57 g"><h3>Fimo Soft bianco, 57 g</h3><p>Panetto Staedtler separato, riservato alla base innevata e alle palline di neve. Ha una <a href='#ricetta'>cottura diversa</a> dal set.</p></article><article class="cosa"><img src="img/i5.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Manuale d’uso"><h3>Manuale d’uso</h3><p>È nella scatola del set: consultatelo per la cottura dei pezzi in pasta del set.</p></article></div>
+<p class="nota"><b>Da casa servono solo:</b> forno, una teglia dedicata alla pasta (non per alimenti), carta da forno, colla forte per il montaggio a freddo, un panno per mani e piano. Facoltativi: un rullo liscio o una bottiglia liscia dedicati alla pasta e qualche stuzzicadenti.</p></section>
+<section id="ricetta"><p class="occhiello">La ricetta</p><h2>Quanto ne usiamo, senza sprechi</h2>
+<p><b>Persona 1 modella il pinguino B</b> (blu notte) e <b>Persona 2 modella il pinguino A</b> (nero): ognuno fa l’altro. Metà blocco = circa 10 g, un quarto = circa 5 g.</p>
+<ul class="ricetta"><li><h3><i style="background:#2b2a30"></i>Nero</h3><dl><div><dt>Pinguino A</dt><dd>corpo 15 g, alette 2 g, supporto 1 g, puntini occhi (circa 18 g)</dd></div></dl></li><li><h3><i style="background:#26497a"></i>Blu notte</h3><dl><div><dt>Pinguino B</dt><dd>corpo 15 g, alette 2 g, supporto 1 g (circa 18 g)</dd></div></dl></li><li><h3><i style="background:#fffaf0"></i>Bianco del set</h3><dl><div><dt>Pinguino A</dt><dd>pancia 4 g, viso 2-3 g, bordo e pompon 1,5 g</dd></div><div><dt>Pinguino B</dt><dd>pancia 4 g, viso 2-3 g, bordo e pompon 1,5 g</dd></div><div><dt>In comune</dt><dd>puntini luce; in tutto circa 16-18 g</dd></div></dl></li><li><h3><i style="background:#ee8a2b"></i>Arancione</h3><dl><div><dt>Pinguino A</dt><dd>becco 1 g, piedini 2 g</dd></div><div><dt>Pinguino B</dt><dd>becco 1 g, piedini 2 g</dd></div><div><dt>In comune</dt><dd>totale circa 6 g</dd></div></dl></li><li><h3><i style="background:#c0382b"></i>Rosso</h3><dl><div><dt>Pinguino A</dt><dd>sciarpa 6 g, cappellino 5 g</dd></div><div><dt>In comune</dt><dd>cuore 8 g; totale 19 g, entro il blocco da 20 g</dd></div></dl></li><li><h3><i style="background:#148f98"></i>Petrolio</h3><dl><div><dt>Pinguino B</dt><dd>sciarpa 6 g</dd></div></dl></li><li><h3><i style="background:#2e8b57"></i>Verde</h3><dl><div><dt>Pinguino B</dt><dd>cappellino 5 g</dd></div><div><dt>In comune</dt><dd>eventuali rametti con gli avanzi</dd></div></dl></li><li><h3><i style="background:#f0a6b5"></i>Rosa</h3><dl><div><dt>Pinguino A</dt><dd>guancette</dd></div><div><dt>Pinguino B</dt><dd>guancette</dd></div><div><dt>In comune</dt><dd>circa 1 g in tutto</dd></div></dl></li><li><h3><i style="background:#fffaf0"></i>Fimo Soft bianco</h3><dl><div><dt>In comune</dt><dd>base circa 40 g, neve circa 7 g, circa 10 g di scorta</dd></div></dl></li></ul>
+<div class="forni"><div class="forno"><h3>Pezzi in pasta del set</h3><p class="gradi">130 °C</p><p><b>20-30 minuti</b>, secondo il manuale incluso nella scatola: verificate sempre il manuale e non superate la temperatura indicata. Pinguini, cuore e supporti.</p></div>
+<div class="forno"><h3>Base in Fimo Soft bianco</h3><p class="gradi b">110 °C</p><p><b>30 minuti</b>, come indicato sulla confezione Fimo. Base innevata e palline di neve, in una cottura separata.</p></div></div>
+<p class="nota attenti"><b>La regola delle due marche.</b> Set e Fimo hanno cotture diverse: <b>non cuoceteli insieme alla stessa temperatura e non mescolateli nello stesso pezzo</b>. Fate due cotture separate (o in sequenza, cambiando temperatura), lasciate raffreddare tutto e incollate a freddo. Per le parti bianche dei pinguini usate il bianco del set, non il Fimo.</p>
+<p class="nota"><b>Sicurezza in breve:</b> la pasta polimerica non è commestibile; teglia, rullo e utensili restano dedicati e non vanno usati per alimenti; lavatevi le mani dopo aver modellato; arieggiate durante la cottura; attenzione a forno, colla e perni.</p></section>
+<section id="parte-1"><p class="occhiello">Parte 1 di 9 · Preparazione</p><h2>Prima si prepara, poi si modella</h2>
+<article class="passo" id="passo-1"><img src="img/p01.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Controllate il pacchetto"><div><span class="num">1</span><h3>Controllate il pacchetto</h3><p>Apritelo insieme e spuntate la <a href='#pacchetto'>lista del pacchetto</a>: set 36 colori, manuale, utensili, accessori e Fimo Soft bianco. Tenete il manuale a portata di mano per la cottura del set.</p><p class="tag">Tutto il contenuto · 5 minuti</p><label class="fatto"><input type="checkbox" data-passo="1"> Fatto</label></div></article>
+<article class="passo" id="passo-2"><img src="img/p02.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Scegliete colori e porzioni"><div><span class="num">2</span><h3>Scegliete colori e porzioni</h3><p>Dividete la pasta in tre gruppi: Persona A, Persona B e parti in comune. Tagliate le porzioni della <a href='#ricetta'>ricetta</a>: metà blocco = circa 10 g, un quarto = circa 5 g.</p><p class="tag">Porzioni nella ricetta · lama a foglia</p><label class="fatto"><input type="checkbox" data-passo="2"> Fatto</label></div></article>
+<article class="passo" id="passo-3"><img src="img/p03.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Condizionate la pasta"><div><span class="num">3</span><h3>Condizionate la pasta</h3><p>Impastate ogni porzione tra le dita per 1-2 minuti, finché è morbida e senza crepe. Lavorate prima i colori chiari e pulitevi le mani tra un colore e l’altro.</p><p class="tag">1-2 minuti a porzione · panno umido</p><label class="fatto"><input type="checkbox" data-passo="3"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Mettete qualcosa di caldo da bere e una playlist natalizia: la preparazione fa parte della serata.</p></section>
+<section id="parte-2"><p class="occhiello">Parte 2 di 9 · I corpi</p><h2>Ognuno modella l’altro</h2>
+<article class="passo" id="passo-4"><img src="img/p04.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Formate le palle dei corpi"><div><span class="num">4</span><h3>Formate le palle dei corpi</h3><p>Ognuno modella il pinguino dell’altro: circa 15 g di nero per A e circa 15 g di blu notte per B. Tenete da parte circa 3 g a testa per alette e supporto.</p><p class="tag">15 g + 3 g a testa · mani</p><label class="fatto"><input type="checkbox" data-passo="4"> Fatto</label></div></article>
+<article class="passo" id="passo-5"><img src="img/p05.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Date la forma ovale"><div><span class="num">5</span><h3>Date la forma ovale</h3><p>Schiacciate ogni palla su carta da forno: ovale alto circa 6,5 cm, largo 4,8 cm e spesso 10-12 mm, retro piatto e base leggermente appiattita. Confrontate con la <a href='#sagome'>sagoma</a>.</p><p class="tag">6,5 × 4,8 cm · sagoma</p><label class="fatto"><input type="checkbox" data-passo="5"> Fatto</label></div></article>
+<article class="passo" id="passo-6"><img src="img/p06.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Ritagliate le pance bianche"><div><span class="num">6</span><h3>Ritagliate le pance bianche</h3><p>Stendete circa 4 g di bianco <b>del set</b> a 3-4 mm per ogni pinguino e ritagliate due ovali di circa 3 × 3,8 cm seguendo la <a href='#sagome'>sagoma</a>.</p><p class="tag">4 g a pinguino · rullo e lama a foglia</p><label class="fatto"><input type="checkbox" data-passo="6"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Lavorate fianco a fianco e confrontate spesso le due forme: devono crescere insieme.</p></section>
+<section id="parte-3"><p class="occhiello">Parte 3 di 9 · Pance e visi</p><h2>I pinguini prendono faccia</h2>
+<article class="passo" id="passo-7"><img src="img/p07.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Applicate le pance"><div><span class="num">7</span><h3>Applicate le pance</h3><p>Appoggiate ogni pancia nella parte bassa del corpo e premete i bordi con il polpastrello, lisciando la giuntura tutto intorno.</p><p class="tag">Bianco del set · spatola piatta</p><label class="fatto"><input type="checkbox" data-passo="7"> Fatto</label></div></article>
+<article class="passo" id="passo-8"><img src="img/p08.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Aggiungete le mascherine del viso"><div><span class="num">8</span><h3>Aggiungete le mascherine del viso</h3><p>Con circa 2-3 g di bianco del set steso a 3 mm ritagliate un ovale largo circa 3,4 cm con due lobi in alto. Premetelo sopra la pancia e lisciate i bordi.</p><p class="tag">2-3 g a pinguino · lama a foglia</p><label class="fatto"><input type="checkbox" data-passo="8"> Fatto</label></div></article>
+<article class="passo" id="passo-9"><img src="img/p09.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Fate gli occhi"><div><span class="num">9</span><h3>Fate gli occhi</h3><p>Due palline nere da 0,5 cm per pinguino, premute sul viso. Aggiungete un puntino bianco minuscolo in alto a sinistra di ciascun occhio: è la luce nello sguardo.</p><p class="tag">Palline da 0,5 cm · punta</p><label class="fatto"><input type="checkbox" data-passo="9"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Lisciate ogni bordo con il polpastrello: è il gesto che fa sembrare tutto un pezzo unico.</p></section>
+<section id="parte-4"><p class="occhiello">Parte 4 di 9 · Dettagli del viso</p><h2>Becchi, guance e piedini</h2>
+<article class="passo" id="passo-10"><img src="img/p10.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Fate i becchi"><div><span class="num">10</span><h3>Fate i becchi</h3><p>Circa 1 g di arancione a cono schiacciato, largo circa 1,2 cm, tra gli occhi e un po’ più in basso. Segnate la linea della bocca con la punta.</p><p class="tag">1 g a pinguino · utensile a punta</p><label class="fatto"><input type="checkbox" data-passo="10"> Fatto</label></div></article>
+<article class="passo" id="passo-11"><img src="img/p11.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Aggiungete le guancette"><div><span class="num">11</span><h3>Aggiungete le guancette</h3><p>Due dischetti rosa da 0,8 cm ai lati del becco, appena premuti. In tutto basta circa 1 g di rosa per entrambi.</p><p class="tag">Circa 1 g in tutto · polpastrello</p><label class="fatto"><input type="checkbox" data-passo="11"> Fatto</label></div></article>
+<article class="passo" id="passo-12"><img src="img/p12.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Fissate i piedini"><div><span class="num">12</span><h3>Fissate i piedini</h3><p>Con circa 2 g di arancione a testa formate due ovali piatti da 1,6 × 1 cm, sporgenti in avanti sotto il corpo. Segnate due righette con la punta.</p><p class="tag">2 g a pinguino · utensile a punta</p><label class="fatto"><input type="checkbox" data-passo="12"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> I dettagli piccoli si premono piano: se si schiacciano, si rifanno in dieci secondi.</p></section>
+<section id="parte-5"><p class="occhiello">Parte 5 di 9 · Alette e scambio</p><h2>A metà lavoro ci si scambia</h2>
+<article class="passo" id="passo-13"><img src="img/p13.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Aggiungete le alette"><div><span class="num">13</span><h3>Aggiungete le alette</h3><p>Con circa 2 g del colore del corpo formate due gocce allungate di circa 3 cm e premetele ai lati, punte in basso e leggermente in avanti.</p><p class="tag">2 g a pinguino · spatola piatta</p><label class="fatto"><input type="checkbox" data-passo="13"> Fatto</label></div></article>
+<article class="passo" id="passo-14"><img src="img/p14.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Controllo e scambio"><div><span class="num">14</span><h3>Controllo e scambio</h3><p>Metteteli fianco a fianco: stessa altezza, sguardo l’uno verso l’altro. Fate una foto, poi <b>scambiatevi i pinguini</b>: da ora ognuno completa il proprio.</p><p class="tag">Foto del «prima» · a quattro mani</p><label class="fatto"><input type="checkbox" data-passo="14"> Fatto</label></div></article>
+<article class="passo" id="passo-15"><img src="img/p15.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Formate i cappellini"><div><span class="num">15</span><h3>Formate i cappellini</h3><p>Stendete circa 5 g di rosso per A e circa 5 g di verde per B, a 4 mm. Ritagliate un triangolo curvo largo circa 4,5 cm e alto 4 cm, piegate la punta di lato e premetelo inclinato sulla testa.</p><p class="tag">5 g a cappellino · lama a foglia</p><label class="fatto"><input type="checkbox" data-passo="15"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Lo scambio è il cuore del regalo: da qui ognuno completa il pinguino che lo rappresenta.</p></section>
+<section id="parte-6"><p class="occhiello">Parte 6 di 9 · Cappellini e sciarpe</p><h2>Vestiti per la neve</h2>
+<article class="passo" id="passo-16"><img src="img/p16.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Bordo bianco e pompon"><div><span class="num">16</span><h3>Bordo bianco e pompon</h3><p>Striscia di bianco del set circa 4,5 × 0,9 cm lungo la base del cappellino e pallina da 1,2 cm sulla punta, rigata con la punta dell’utensile.</p><p class="tag">Circa 1,5 g a testa · utensile a punta</p><label class="fatto"><input type="checkbox" data-passo="16"> Fatto</label></div></article>
+<article class="passo" id="passo-17"><img src="img/p17.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Preparate le strisce sciarpa"><div><span class="num">17</span><h3>Preparate le strisce sciarpa</h3><p>Stendete circa 6 g a testa a 4 mm: rossa per A, petrolio per B. Ogni striscia misura circa 9 × 1,4 cm; segnate le righe della maglia con la punta.</p><p class="tag">6 g a sciarpa · rullo e punta</p><label class="fatto"><input type="checkbox" data-passo="17"> Fatto</label></div></article>
+<article class="passo" id="passo-18"><img src="img/p18.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Avvolgete le sciarpe"><div><span class="num">18</span><h3>Avvolgete le sciarpe</h3><p>Girate la striscia intorno al collo, incrociate le estremità sul davanti e lasciatene scendere una sulla pancia. Tagliate 4-5 frangette all’estremità che scende.</p><p class="tag">Frange con la lama a foglia</p><label class="fatto"><input type="checkbox" data-passo="18"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Scegliete l’uno il colore della sciarpa dell’altro, anche fuori dalla ricetta: le quantità restano le stesse.</p></section>
+<section id="parte-7"><p class="occhiello">Parte 7 di 9 · Cuore e supporti</p><h2>Il cuore con le vostre iniziali</h2>
+<article class="passo" id="passo-19"><img src="img/p19.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Create il cuore centrale, insieme"><div><span class="num">19</span><h3>Create il cuore centrale, insieme</h3><p>Con circa 8 g di rosso formate un cuore spesso circa 8 mm, largo 3,2 cm e alto 3 cm: due palline in alto, una punta in basso, tutto lisciato con le dita.</p><p class="tag">8 g di rosso · <a href='#sagome'>sagoma</a></p><label class="fatto"><input type="checkbox" data-passo="19"> Fatto</label></div></article>
+<article class="passo" id="passo-20"><img src="img/p20.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Incidete iniziali e data"><div><span class="num">20</span><h3>Incidete iniziali e data</h3><p>Con la punta incidete sul cuore le vostre iniziali e la data, senza premere troppo. Ognuno incide l’iniziale dell’altro.</p><p class="tag">Utensile a punta · mano leggera</p><label class="fatto"><input type="checkbox" data-passo="20"> Fatto</label></div></article>
+<article class="passo" id="passo-21"><img src="img/p21.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Formate i supporti retro"><div><span class="num">21</span><h3>Formate i supporti retro</h3><p>Con il grammo tenuto da parte per ciascun pinguino fate un triangolo spesso circa 6 mm e alto circa 3 cm: si cuoce separato e si incolla sul retro come un cavalletto.</p><p class="tag">1 g a testa · spatola piatta</p><label class="fatto"><input type="checkbox" data-passo="21"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Incidete iniziali e data a mano leggera: si deve leggere, non tagliare.</p></section>
+<section id="parte-8"><p class="occhiello">Parte 8 di 9 · Base e prima cottura</p><h2>La neve in Fimo, i pinguini in forno</h2>
+<article class="passo" id="passo-22"><img src="img/p22.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Stendete la base Fimo"><div><span class="num">22</span><h3>Stendete la base Fimo</h3><p>Condizionate circa 40 g di <b>Fimo Soft bianco</b>, stendetelo a circa 4 mm e ritagliate un ovale di circa 14 × 8 cm. Sollevate appena i bordi per l’effetto neve.</p><p class="tag">40 g di Fimo · rullo e lama a foglia</p><label class="fatto"><input type="checkbox" data-passo="22"> Fatto</label></div></article>
+<article class="passo" id="passo-23"><img src="img/p23.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Palline di neve e impronte"><div><span class="num">23</span><h3>Palline di neve e impronte</h3><p>Con altri circa 7 g di Fimo formate palline di neve. Segnate sulla base due impronte leggere dove staranno i pinguini; restano circa 10 g di Fimo di scorta.</p><p class="tag">7 g di Fimo · polpastrello</p><label class="fatto"><input type="checkbox" data-passo="23"> Fatto</label></div></article>
+<article class="passo" id="passo-24"><img src="img/p24.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Preparate la cottura del set"><div><span class="num">24</span><h3>Preparate la cottura del set</h3><p>Pinguini, cuore e supporti (pasta del set) su carta da forno in una teglia dedicata, senza che si tocchino. Cuocete secondo il manuale incluso: indicazione operativa <b>130 °C per 20-30 minuti</b>, verificando il manuale.</p><p class="tag">Solo pasta del set · teglia dedicata</p><label class="fatto"><input type="checkbox" data-passo="24"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Prima i pezzi del set secondo il manuale, poi la base Fimo alla sua temperatura: mai insieme.</p></section>
+<section id="parte-9"><p class="occhiello">Parte 9 di 9 · Seconda cottura e montaggio</p><h2>Raffreddare, incollare, ammirare</h2>
+<article class="passo" id="passo-25"><img src="img/p25.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Cuocete la base Fimo, separata"><div><span class="num">25</span><h3>Cuocete la base Fimo, separata</h3><p>Base e palline di neve in Fimo Soft bianco vanno in forno da sole: <b>110 °C per 30 minuti</b>. Le due marche non si cuociono insieme alla stessa temperatura e non si mescolano nello stesso pezzo.</p><p class="tag">Solo Fimo · 110 °C, 30 minuti</p><label class="fatto"><input type="checkbox" data-passo="25"> Fatto</label></div></article>
+<article class="passo" id="passo-26"><img src="img/p26.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Raffreddate e incollate a freddo"><div><span class="num">26</span><h3>Raffreddate e incollate a freddo</h3><p>Lasciate raffreddare completamente tutti i pezzi. Poi incollate con colla forte: supporti sul retro, pinguini sulla base, cuore tra le alette e palline di neve intorno.</p><p class="tag">Colla forte · pezzi freddi</p><label class="fatto"><input type="checkbox" data-passo="26"> Fatto</label></div></article>
+<article class="passo" id="passo-27"><img src="img/p27.webp" width="640" height="424" loading="lazy" alt="Illustrazione: Rifinite e firmate la serata"><div><span class="num">27</span><h3>Rifinite e firmate la serata</h3><p>Vernice trasparente opaca facoltativa sui pinguini, lucida solo sul cuore se volete. Poi una foto insieme alla scenetta e una dedica sul bigliettino.</p><p class="tag">Scenetta circa 14 × 9 cm</p><label class="fatto"><input type="checkbox" data-passo="27"> Fatto</label></div></article>
+<p class="nota"><b>Consiglio di coppia:</b> Non toccate i pezzi caldi: appena usciti dal forno sono ancora morbidi e si deformano.</p></section>
+<section id="cuoricini"><p class="occhiello">Extra · Con gli avanzi e gli accessori</p><h2>Due cuoricini abbinati da appendere</h2>
+<p>Vi restano quasi tutti i 36 colori e la confezione accessori: ecco il secondo progetto della serata, o della prossima. Un cuore per ciascuno, con il mini pinguino e l’iniziale dell’altro.</p>
+<article class="passo"><img src="img/a.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Due cuoricini con gli avanzi"><div><span class="num">A</span><h3>Due cuoricini con gli avanzi</h3><p>Con circa 10 g a testa di due colori avanzati del set stendete a 5 mm e ritagliate due cuori larghi circa 6 cm. Su ognuno appoggiate un mini pinguino piatto (ovale scuro circa 3 cm, pancia e viso bianchi, becco arancione) e incidete l’iniziale dell’altro.</p><p class="tag">Avanzi del set · lama a foglia</p></div></article><article class="passo"><img src="img/b.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Inserite i perni a occhiello"><div><span class="num">B</span><h3>Inserite i perni a occhiello</h3><p>Prima della cottura spingete un perno a occhiello metallico in cima a ogni cuore, con l’anello fuori e la punta ben dentro la pasta. È così che il cuoricino si potrà appendere.</p><p class="tag">2 perni a occhiello · prima del forno</p></div></article><article class="passo"><img src="img/c.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Cuocete i cuoricini"><div><span class="num">C</span><h3>Cuocete i cuoricini</h3><p>Sono pasta del set, come i pinguini: secondo il manuale incluso, indicazione operativa <b>130 °C per 20-30 minuti</b>. Lasciateli raffreddare completamente.</p><p class="tag">Solo pasta del set · teglia dedicata</p></div></article><article class="passo"><img src="img/d.webp" width="560" height="380" loading="lazy" alt="Illustrazione: Agganciate laccetti o portachiavi"><div><span class="num">D</span><h3>Agganciate laccetti o portachiavi</h3><p>Da freddi, agganciate a ogni occhiello uno dei 4 laccetti neri con moschettone: un cuoricino per ciascuno. In alternativa, per uno dei due usate l’anello portachiavi con catenella.</p><p class="tag">2 laccetti · oppure 1 portachiavi</p></div></article>
+<p class="nota"><b>Per le prossime creazioni</b> restano gancetti per orecchini, 5 perline gialle, mollettina nera, base rotonda tipo spilla, base anello, gli altri laccetti e gli altri perni a occhiello. Orecchini, spilla e anello abbinati sono un ottimo seguito.</p></section>
+<section id="sagome"><p class="occhiello">Misure</p><h2>Sagome guida</h2>
+<p>Potete misurare con un righello, oppure stampare le sagome e ritagliarle.</p>
+<ul class="misure"><li><b>Corpo:</b> ovale 4,8 × 6,5 cm</li><li><b>Pancia:</b> ovale 3 × 3,8 cm</li><li><b>Cuore:</b> 3,2 × 3 cm</li><li><b>Supporto:</b> triangolo alto 3 cm</li><li><b>Base innevata:</b> ovale 14 × 8 cm</li></ul>
+<a class="bottone" href="sagome.pdf">Apri le sagome da stampare</a>
+<p>Stampate al <b>100%</b>, senza «adatta alla pagina», e controllate il righello sul foglio: deve misurare esattamente 5 cm.</p></section>
+</main>
+<footer><p class="fine">Le cose belle si costruiscono insieme.<br>Buon Natale!</p><button id="azzera" type="button" style="font:inherit;background:none;border:0;color:inherit;text-decoration:underline;padding:12px;cursor:pointer">Ricomincia da capo</button></footer>
+<script>
+(function(){
+var K='natale-in-due',c=[].slice.call(document.querySelectorAll('[data-passo]')),s=[];
+try{s=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
+c.forEach(function(x){x.checked=s.indexOf(x.dataset.passo)>-1;x.addEventListener('change',agg)});
+function agg(){
+ var f=c.filter(function(x){return x.checked}),p=c.filter(function(x){return !x.checked})[0],r=document.getElementById('riprendi');
+ try{localStorage.setItem(K,JSON.stringify(f.map(function(x){return x.dataset.passo})))}catch(e){}
+ document.getElementById('conto').textContent=f.length+' di 27';
+ document.getElementById('avanti').value=f.length;
+ r.href=p?'#passo-'+p.dataset.passo:'#cuoricini';
+ r.textContent=p?'Vai al passo '+p.dataset.passo:'Finito!';
+}
+document.getElementById('azzera').addEventListener('click',function(){if(confirm('Togliere tutte le spunte?')){c.forEach(function(x){x.checked=false});agg();scrollTo(0,0)}});
+agg();
+})();
+</script>
+</body>
+</html>
